@@ -80,7 +80,6 @@ class Command(Model):
 
 class ProtocolError(RuntimeError):
     """The response frame or XML is malformed or unexpected."""
-    pass
 
 
 class ManagementError(RuntimeError):
